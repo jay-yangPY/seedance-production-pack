@@ -19,6 +19,20 @@ Most Seedance skills help you write *one* good prompt. This one is for the hard 
 
 Every clip above is a single raw 30-second generation — no editing. Prompts and reference images for each are in [`examples/`](examples/).
 
+## Run one clip in 10 minutes (start here)
+
+Skip the rules for now and get one 30-second clip first:
+
+1. **Open any AI** (DeepSeek, ChatGPT, Claude, Doubao), upload [`for-any-ai/规则合一_上传给AI.md`](for-any-ai/规则合一_上传给AI.md) and send (swap in your own idea):
+
+   > Using these rules, make a production pack for one 30-second clip. Idea: a convenience store on a rainy night; the clerk catches an orange cat stealing oden. Vertical 9:16. Skip the script and review steps and give me two things: (1) the 2–4 images to make, each with an image prompt; (2) one 30-second prompt ready to paste into Seedance 2.5, with the upload order of the images.
+
+2. **Images**: paste each image prompt into Doubao / Jimeng (or any image model) and save them with the names it gives.
+
+3. **Video**: in Doubao's 视频生成 (video generation) panel, pick **Seedance 2.5**, upload the images in order, paste the prompt, generate. Pick the model in that panel — typing "generate a video" in the chat uses an older model.
+
+Once that works, use the full workflow below for longer pieces.
+
 ## What you get
 
 Give it an idea or a script. It hands back five things, every time:
